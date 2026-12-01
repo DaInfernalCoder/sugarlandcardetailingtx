@@ -1,5 +1,46 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.sugarlandcardetailingtx.shop",
@@ -31,6 +72,7 @@
     }
   ],
   "files": [
+    "/30ed1fe5641592b15f4b9b1b9fae837d.txt",
     "/about/index.html",
     "/assets/fonts/archivo-black.ttf",
     "/assets/fonts/ibm-plex-mono-500.ttf",
@@ -45,12 +87,51 @@
     "/assets/photos/interior-care.webp",
     "/assets/photos/panel-reflection.webp",
     "/assets/photos/wheel-rinse.webp",
+    "/assets/seo/sltx-hand-wash-1000.webp",
+    "/assets/seo/sltx-hand-wash-800.webp",
+    "/assets/seo/sltx-hand-wash-900.webp",
+    "/assets/seo/sltx-hero-chrome-detail-1000.webp",
+    "/assets/seo/sltx-hero-chrome-detail-800.webp",
+    "/assets/seo/sltx-hero-chrome-detail-900.webp",
+    "/assets/seo/sltx-interior-care-1000.webp",
+    "/assets/seo/sltx-interior-care-800.webp",
+    "/assets/seo/sltx-interior-care-900.webp",
+    "/assets/seo/sltx-panel-reflection-1000.webp",
+    "/assets/seo/sltx-panel-reflection-800.webp",
+    "/assets/seo/sltx-panel-reflection-900.webp",
+    "/assets/seo/sltx-wheel-rinse-1000.webp",
+    "/assets/seo/sltx-wheel-rinse-800.webp",
+    "/assets/seo/sltx-wheel-rinse-900.webp",
+    "/blog/how-often-should-you-detail-a-car-in-houston/index.html",
+    "/blog/index.html",
+    "/blog/questions-to-ask-before-hiring-a-mobile-detailer/index.html",
+    "/blog/summer-heat-and-your-dashboard/index.html",
     "/contact/index.html",
+    "/faq/index.html",
     "/favicon.svg",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
+    "/locations/new-territory-sugar-land-tx/exterior-car-detailing-new-territory/index.html",
+    "/locations/new-territory-sugar-land-tx/headlight-restoration-new-territory/index.html",
+    "/locations/new-territory-sugar-land-tx/index.html",
+    "/locations/new-territory-sugar-land-tx/interior-car-detailing-new-territory/index.html",
+    "/locations/new-territory-sugar-land-tx/mobile-car-wash-new-territory/index.html",
+    "/locations/pecan-grove-richmond-tx/exterior-car-detailing-pecan-grove/index.html",
+    "/locations/pecan-grove-richmond-tx/headlight-restoration-pecan-grove/index.html",
+    "/locations/pecan-grove-richmond-tx/index.html",
+    "/locations/pecan-grove-richmond-tx/interior-car-detailing-pecan-grove/index.html",
+    "/locations/pecan-grove-richmond-tx/mobile-car-wash-pecan-grove/index.html",
+    "/locations/sugar-creek-sugar-land-tx/exterior-car-detailing-sugar-creek/index.html",
+    "/locations/sugar-creek-sugar-land-tx/headlight-restoration-sugar-creek/index.html",
+    "/locations/sugar-creek-sugar-land-tx/index.html",
+    "/locations/sugar-creek-sugar-land-tx/interior-car-detailing-sugar-creek/index.html",
+    "/locations/sugar-creek-sugar-land-tx/mobile-car-wash-sugar-creek/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/privacy-policy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/seo-pages.css",
@@ -59,6 +140,7 @@
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/site.webmanifest",
     "/sitemap.xml",
     "/styles.css"

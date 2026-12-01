@@ -1,27 +1,50 @@
 # Sugar Land Mobile Car Detailing TX
+> Appointment-based mobile car detailing in Sugar Land, Texas: interior and exterior detailing, mobile car wash and headlight restoration, at flat rates.
 
-> Appointment-based mobile car detailing in Sugar Land, Texas.
-
-## Primary pages
-- [Homepage](https://sugarlandcardetailingtx.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://sugarlandcardetailingtx.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://sugarlandcardetailingtx.shop/#local-detailing): How mobile detailing works in Sugar Land.
-
-## Verified business facts
+## Business facts
 - Business name: Sugar Land Mobile Car Detailing TX
-- Primary service area: Sugar Land, Texas
+- Address: 2109 Hwy 6, Sugar Land, TX 77478
 - Telephone: +1 832-242-9380
-- Service: Appointment-based mobile car detailing
+- Service area: Sugar Land, TX (Sugar Creek, New Territory) and Pecan Grove in Richmond
+- Prices: Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://sugarlandcardetailingtx.shop/scheduling
-- Google review profile: https://g.page/r/CcoOFsi0FSebEBM/review
+- Google profile and reviews: https://www.google.com/maps?cid=11179928466165731018
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://sugarlandcardetailingtx.shop/services/)
-- [Interior Car Detailing](https://sugarlandcardetailingtx.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://sugarlandcardetailingtx.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://sugarlandcardetailingtx.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://sugarlandcardetailingtx.shop/services/headlight-restoration/)
-- [About](https://sugarlandcardetailingtx.shop/about/)
-- [Contact](https://sugarlandcardetailingtx.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://sugarlandcardetailingtx.shop/)
+- [Services](https://sugarlandcardetailingtx.shop/services/): all services and flat rates
+- [Locations](https://sugarlandcardetailingtx.shop/locations/): where we work
+- [FAQ](https://sugarlandcardetailingtx.shop/faq/)
+- [Reviews](https://sugarlandcardetailingtx.shop/reviews/)
+- [Gallery](https://sugarlandcardetailingtx.shop/gallery/)
+- [About](https://sugarlandcardetailingtx.shop/about/) and [Contact](https://sugarlandcardetailingtx.shop/contact/)
+
+## Services
+- [Interior Car Detailing](https://sugarlandcardetailingtx.shop/services/interior-car-detailing/): Basic Detail $200 and Premium Detail $250 for cabins, seats, carpet and glass
+- [Exterior Car Detailing](https://sugarlandcardetailingtx.shop/services/exterior-car-detailing/): Hand wash, rims, tires, jambs and spot-free dry from $50
+- [Mobile Car Wash](https://sugarlandcardetailingtx.shop/services/mobile-car-wash/): Hand wash at your driveway, office or apartment parking space
+- [Headlight Restoration](https://sugarlandcardetailingtx.shop/services/headlight-restoration/): Outer-lens polishing for hazy, yellowed headlights
+
+## Locations
+- [Sugar Creek](https://sugarlandcardetailingtx.shop/locations/sugar-creek-sugar-land-tx/): Sugar Creek, Sugar Land: detailing for established golf-community driveways
+- [New Territory](https://sugarlandcardetailingtx.shop/locations/new-territory-sugar-land-tx/): New Territory, Sugar Land: mobile detailing for a large west-side community
+- [Pecan Grove](https://sugarlandcardetailingtx.shop/locations/pecan-grove-richmond-tx/): Pecan Grove, Richmond: detailing in the neighborhood next to Sugar Land
+
+## Services by area
+- [Interior Car Detailing in Sugar Creek](https://sugarlandcardetailingtx.shop/locations/sugar-creek-sugar-land-tx/interior-car-detailing-sugar-creek/)
+- [Exterior Car Detailing in Sugar Creek](https://sugarlandcardetailingtx.shop/locations/sugar-creek-sugar-land-tx/exterior-car-detailing-sugar-creek/)
+- [Mobile Car Wash in Sugar Creek](https://sugarlandcardetailingtx.shop/locations/sugar-creek-sugar-land-tx/mobile-car-wash-sugar-creek/)
+- [Headlight Restoration in Sugar Creek](https://sugarlandcardetailingtx.shop/locations/sugar-creek-sugar-land-tx/headlight-restoration-sugar-creek/)
+- [Interior Car Detailing in New Territory](https://sugarlandcardetailingtx.shop/locations/new-territory-sugar-land-tx/interior-car-detailing-new-territory/)
+- [Exterior Car Detailing in New Territory](https://sugarlandcardetailingtx.shop/locations/new-territory-sugar-land-tx/exterior-car-detailing-new-territory/)
+- [Mobile Car Wash in New Territory](https://sugarlandcardetailingtx.shop/locations/new-territory-sugar-land-tx/mobile-car-wash-new-territory/)
+- [Headlight Restoration in New Territory](https://sugarlandcardetailingtx.shop/locations/new-territory-sugar-land-tx/headlight-restoration-new-territory/)
+- [Interior Car Detailing in Pecan Grove](https://sugarlandcardetailingtx.shop/locations/pecan-grove-richmond-tx/interior-car-detailing-pecan-grove/)
+- [Exterior Car Detailing in Pecan Grove](https://sugarlandcardetailingtx.shop/locations/pecan-grove-richmond-tx/exterior-car-detailing-pecan-grove/)
+- [Mobile Car Wash in Pecan Grove](https://sugarlandcardetailingtx.shop/locations/pecan-grove-richmond-tx/mobile-car-wash-pecan-grove/)
+- [Headlight Restoration in Pecan Grove](https://sugarlandcardetailingtx.shop/locations/pecan-grove-richmond-tx/headlight-restoration-pecan-grove/)
+
+## Guides
+- [How often should you detail a car in the Houston area?](https://sugarlandcardetailingtx.shop/blog/how-often-should-you-detail-a-car-in-houston/): How often to wash, detail the interior and polish headlights on a car in the Houston area, based on heat, humidity, parking and how you use the vehicle.
+- [Questions to ask before hiring a mobile car detailer](https://sugarlandcardetailingtx.shop/blog/questions-to-ask-before-hiring-a-mobile-detailer/): Seven practical questions to ask a mobile car detailer in Sugar Land before you book: scope, price, water, access, products and what happens if something goes wrong.
+- [Summer heat and your car's dashboard: how to protect it](https://sugarlandcardetailingtx.shop/blog/summer-heat-and-your-dashboard/): Texas summer heat and UV crack dashboards, dry leather and cloud headlights. Learn what happens and the habits and services that slow the damage in Sugar Land.
